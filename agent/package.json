@@ -5,5 +5,5 @@
   "type": "commonjs",
   "main": "agent.js",
   "scripts": { "start": "node agent.js" },
-  "dependencies": { "ws": "^8.18.0" }
+  "dependencies": { "ws": "^8.23.2" }
 }
